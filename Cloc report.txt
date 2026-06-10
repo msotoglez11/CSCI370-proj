@@ -1,0 +1,26 @@
+      15 text files.
+      15 unique files.
+       0 files ignored.
+
+github.com/AlDanial/cloc v 2.06  T=0.15 s (98.6 files/s, 20618.8 lines/s)
+----------------------------------------------------------------------------------------
+File                                      blank        comment           code
+----------------------------------------------------------------------------------------
+DictionaryParser.java                        59            140            398
+PlayerComparisonPanel.java                   54             71            181
+SearchPanel.java                             36             61            171
+DataStorage.java                             20             54            158
+OfflineQueryPanel.java                       33             43            144
+LoginGUI.java                                27             41            131
+AdminPanel.java                              22             43            124
+RecentSearchesPanel.java                     22             38            103
+WebFetcher.java                              21             46            100
+MainFrame.java                               19             51             98
+Main.java                                    21             39             91
+WordData.java                                20             42             88
+UserManager.java                             15             49             86
+TransactionLog.java                          11             41             49
+User.java                                    12             30             34
+----------------------------------------------------------------------------------------
+SUM:                                        392            789           1956
+----------------------------------------------------------------------------------------
