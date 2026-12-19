@@ -3,7 +3,7 @@ import java.awt.*;
 import java.awt.event.*;
 import java.util.List;
 
-// PlayerComparisonPanel is Innovation 2 — Word Comparison.
+// WordComparisonPanel is Innovation 2 — Word Comparison.
 //
 // The user picks two words from dropdown menus (populated from DataStorage)
 // and clicks Compare. The panel then shows both words' fields side by side
@@ -21,7 +21,7 @@ import java.util.List;
 // Search tab) appear in the dropdown menus. The Refresh Dropdowns button
 // updates the list without needing to restart.
 
-public class PlayerComparisonPanel extends JPanel {
+public class WordComparisonPanel extends JPanel {
 
     // Reference to storage so we can read word records and populate the dropdowns
     private DataStorage storage;
@@ -37,7 +37,7 @@ public class PlayerComparisonPanel extends JPanel {
     private JLabel statusLabel;
 
     // Creates the panel and builds the UI
-    public PlayerComparisonPanel(DataStorage storage) {
+    public WordComparisonPanel(DataStorage storage) {
         this.storage = storage;
         buildUI();
     }

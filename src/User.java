@@ -12,9 +12,8 @@ import java.io.Serializable;
 //   GUEST — can search Wiktionary and see the results, but can't save
 //            anything to storage
 //
-// Passwords are stored as plain text in users.txt. The class still has the
-// method named getPasswordHash() just because that was the original name
-// from when we used SHA-256, but now it just returns the plain password string.
+// Passwords are never stored here in plain text: passwordHash holds a
+// "salt:hash" string produced by UserManager.hashPassword() (PBKDF2-HMAC-SHA256).
 //
 // Implements Serializable so Java doesn't complain about it being stored in
 // collections, though we don't actually use binary serialization anywhere.
@@ -31,7 +30,7 @@ public class User implements Serializable {
     }
 
     private String username;     // the login name — stored lowercase
-    private String passwordHash; // the password (plain text)
+    private String passwordHash; // salted PBKDF2 hash, "salt:hash"
     private Role   role;         // what this user is allowed to do
 
     // Creates a user with all three required fields
@@ -43,11 +42,11 @@ public class User implements Serializable {
 
     // Getters — used throughout the GUI to check permissions and display the username
     public String getUsername()     { return username; }
-    public String getPasswordHash() { return passwordHash; } // returns plain text password
+    public String getPasswordHash() { return passwordHash; }
     public Role   getRole()         { return role; }
 
     // Updates the password — not currently used in the UI but kept for completeness
-    public void setPasswordHash(String password) { this.passwordHash = password; }
+    public void setPasswordHash(String hash) { this.passwordHash = hash; }
 
     // Returns true if this user is an admin — used by MainFrame to decide
     // whether to show the Admin Panel tab

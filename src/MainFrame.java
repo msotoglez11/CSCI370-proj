@@ -44,7 +44,7 @@ public class MainFrame extends JFrame {
     private SearchPanel           searchPanel;
     private OfflineQueryPanel     offlinePanel;
     private RecentSearchesPanel   historyPanel;
-    private PlayerComparisonPanel comparisonPanel;
+    private WordComparisonPanel comparisonPanel;
     private AdminPanel            adminPanel;
 
     private JTabbedPane tabbedPane;
@@ -93,7 +93,7 @@ public class MainFrame extends JFrame {
         searchPanel     = new SearchPanel(storage, log, currentUser);
         offlinePanel    = new OfflineQueryPanel(storage, log, currentUser);
         historyPanel    = new RecentSearchesPanel();
-        comparisonPanel = new PlayerComparisonPanel(storage);
+        comparisonPanel = new WordComparisonPanel(storage);
 
         // Tell SearchPanel where to push history entries after each search
         // so the Word History tab stays up to date (Innovation 1)

@@ -101,7 +101,7 @@ public class Main {
         }
 
         // Load user accounts. If users.txt does not exist yet, a default
-        // admin account is created automatically (username: admin, password: admin123)
+        // admin account is created with a random password printed to the console
         userManager.loadUsers();
 
         // Keep final references so they can be used inside the lambda below
@@ -144,8 +144,8 @@ public class Main {
         System.out.println();
         System.out.println("Lines beginning with '#' are treated as comments and skipped.");
         System.out.println();
-        System.out.println("Default accounts:");
-        System.out.println("  Username: admin   Password: admin123   Role: ADMIN");
+        System.out.println("Default account:");
+        System.out.println("  On first launch an 'admin' account is created and its password is printed to the console.");
         System.out.println();
     }
 }
